@@ -4,8 +4,10 @@
   "description": "Gestor de tareas — POO + Programación Funcional + Programación Lógica. Trabajo práctico.",
   "main": "dist/main.js",
   "scripts": {
-    "dev": "ts-node src/main.ts"
-  },
+  "dev": "ts-node src/main.ts",
+  "demo": "ts-node src/main.ts --demo"
+},
+  
   "dependencies": {
     "prompt-sync": "^4.2.0",
     "uuid": "^9.0.1"
